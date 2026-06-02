@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Quiz WhatsApp</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="panel intro-panel" aria-label="Resumo do quiz">
+        <div class="brand-row">
+          <div class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48" role="img">
+              <path d="M24 5C13.5 5 5 12.8 5 22.5c0 4 1.5 7.8 4.1 10.8L7 43l10.2-2.7A20.8 20.8 0 0 0 24 41c10.5 0 19-7.8 19-17.5S34.5 5 24 5Z" />
+              <path d="M16.5 15.6c.4-.8.8-.9 1.4-.9h1c.4 0 .8.1 1 .7l1.5 3.5c.2.5.2.9-.1 1.3l-.7.8c-.3.4-.3.7 0 1.1 1 1.7 2.4 3.1 4.1 4.1.4.3.8.3 1.1 0l.9-.8c.4-.3.8-.4 1.3-.2l3.3 1.5c.6.3.8.7.7 1.2-.1.8-.5 2.1-1.5 2.9-.9.8-2.1 1-3.7.6-5.2-1.2-10.7-6.6-12-11.8-.4-1.5-.2-2.7.6-3.6.2-.2.4-.4.6-.5Z" />
+            </svg>
+          </div>
+          <div>
+            <p class="eyebrow">Teste de conhecimento</p>
+            <h1>Quiz WhatsApp</h1>
+          </div>
+        </div>
+
+        <div class="phone-visual" aria-hidden="true">
+          <div class="phone-top"></div>
+          <div class="chat-row received">Voce sabe usar os recursos?</div>
+          <div class="chat-row sent">Vamos testar.</div>
+          <div class="chat-row received small">5 niveis</div>
+          <div class="chat-row sent small">5 acertos para avancar</div>
+        </div>
+
+        <div class="stats-grid">
+          <div>
+            <span id="totalQuestions">25</span>
+            <p>Perguntas</p>
+          </div>
+          <div>
+            <span>5</span>
+            <p>Niveis</p>
+          </div>
+          <div>
+            <span id="bestScore">0%</span>
+            <p>Melhor</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel quiz-panel" aria-label="Quiz">
+        <div class="quiz-header">
+          <div>
+            <p class="eyebrow" id="questionLevel">Iniciante</p>
+            <h2 id="questionTitle">Pronto para comecar?</h2>
+          </div>
+          <div class="score-pill">
+            <span id="currentScore">0</span>/<span id="currentIndex">0</span>
+          </div>
+        </div>
+
+        <div class="progress-track" aria-hidden="true">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+
+        <div id="answerList" class="answer-list"></div>
+
+        <div id="feedback" class="feedback" aria-live="polite"></div>
+
+        <div class="actions">
+          <button id="restartButton" class="ghost-button" type="button">Reiniciar</button>
+          <button id="nextButton" class="primary-button" type="button">Comecar</button>
+        </div>
+      </section>
+
+      <section class="panel review-panel" aria-label="Revisao">
+        <div class="section-heading">
+          <p class="eyebrow">Revisao</p>
+          <h2>Suas respostas</h2>
+        </div>
+        <div id="reviewList" class="review-list">
+          <p class="empty-state">A revisao aparece conforme voce responde.</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
